@@ -1,16 +1,32 @@
-ASIA'S WORLD — PWA 0.3.1
+ASIA'S WORLD — DEVELOPMENT PREVIEW v1.4
 
 CONTENUTO
-- index.html: applicazione web
-- manifest.webmanifest: configurazione installabile
-- sw.js: cache/offline
+- index.html: applicazione web con navigazione e moduli base
+- manifest.webmanifest: configurazione PWA
+- sw.js: service worker con cache versionata
 - icon.svg: icona
 
+FUNZIONI PRESENTI
+- 13 aree e navigazione centrale
+- archivio locale IndexedDB
+- migrazione di base dai dati legacy in localStorage (chiave asias-world-pwa-v1)
+- Planner: attività, scadenze e campo ricorrenza
+- Finance: entrate, uscite e saldo dei movimenti registrati
+- Growth, My World, Evolution e contenuti generici per le altre aree
+- ricerca globale nei contenuti salvati
+- esportazione/importazione backup JSON
+- impostazioni Chatty: autonomia assistita, shopping con approvazione, dati salute privati
+- Chatty locale a risposte guidate
+
+LIMITI E PRIVACY
+Questa è una preview di sviluppo, non una release definitiva.
+IndexedDB è un archivio locale del browser, non una cifratura. I dati non si sincronizzano automaticamente tra dispositivi.
+Chatty non è ancora un modello AI generativo. Non sono presenti integrazioni esterne, pagamenti, notifiche push affidabili o backend.
+Le aree specialistiche sono strutturate e pronte per ulteriori moduli, ma non tutte hanno ancora le funzioni di prodotto complete.
+Non inserire password, numeri completi di carte o segreti.
+
+INSTALLAZIONE
+Servire i file via HTTPS e aprire il sito in Safari; su iPhone/iPad usare Condividi > Aggiungi alla schermata Home.
+
 PUBBLICAZIONE
-Carica TUTTI questi file nella root del repository GitHub (non la cartella contenitore). Poi attiva Settings > Pages > Deploy from a branch > main > /(root).
-
-INSTALLAZIONE SU IPAD/IPHONE
-Apri l'URL HTTPS pubblicato in Safari > Condividi > Aggiungi alla schermata Home.
-
-DATI E PRIVACY
-I dati vengono salvati in localStorage nel browser del dispositivo. Non sono sincronizzati né cifrati end-to-end. Evita di inserire password, dati bancari completi o informazioni altamente sensibili. Cancellare i dati del sito/browser può eliminarli. Chatty è una funzione locale a risposte guidate, non un modello AI generativo.
+Non caricare questa preview direttamente su main senza test e backup. Usare prima un branch o repository di staging.
