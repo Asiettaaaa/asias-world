@@ -1,1 +1,18 @@
-{"name":"Asia's World","short_name":"Asia's World","description":"A universe of my own","start_url":"./","scope":"./","display":"standalone","orientation":"any","background_color":"#F6F2ED","theme_color":"#17243B","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
+{
+  "name": "Asia's World",
+  "short_name": "Asia's World",
+  "description": "Il tuo universo personale",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f2ed",
+  "theme_color": "#17243b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

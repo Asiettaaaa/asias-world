@@ -1,16 +1,36 @@
-ASIA'S WORLD — PWA 0.3.1
+# Asia's World — Release 2.0 Candidate
 
-CONTENUTO
-- index.html: applicazione web
-- manifest.webmanifest: configurazione installabile
-- sw.js: cache/offline
-- icon.svg: icona
+Pacchetto di sviluppo candidato, NON release definitiva e NON ancora collaudato su dispositivi reali.
 
-PUBBLICAZIONE
-Carica TUTTI questi file nella root del repository GitHub (non la cartella contenitore). Poi attiva Settings > Pages > Deploy from a branch > main > /(root).
+## Contenuto
+- `index.html`: PWA responsive con 13 aree, IndexedDB v3, CRUD locale, backup/import JSON, planner con generazione della ricorrenza successiva, mini quiz patente e predisposizione endpoint Chatty.
+- `manifest.webmanifest`: metadati installazione PWA.
+- `sw.js`: cache offline di base.
+- `icon.svg`: icona.
+- `backend/CHAT_ENDPOINT_CONTRACT.md`: contratto per collegare un backend AI sicuro.
+- `docs/TEST_AND_RELEASE_CHECKLIST.md`: controlli prima della pubblicazione.
 
-INSTALLAZIONE SU IPAD/IPHONE
-Apri l'URL HTTPS pubblicato in Safari > Condividi > Aggiungi alla schermata Home.
+## Funzioni presenti
+Tutte le 13 aree hanno moduli di registrazione e consultazione; alcune includono funzioni specifiche:
+- Planner: priorità, data/ora, completamento e generazione dell'occorrenza successiva per attività ricorrenti.
+- Finance: entrate, uscite e saldo dei movimenti registrati.
+- Knowledge Academy: registro lezioni e materie.
+- Style Studio: capi, categorie, colori e stagioni.
+- Home Management: frequenze, stanze e scadenze.
+- Smart Shopping: wishlist, negozi, budget e stati che richiedono approvazione umana.
+- Driving School: quiz dimostrativo di esercitazione.
+- Chatty: assistenza locale limitata e chiamata opzionale a endpoint backend configurato.
 
-DATI E PRIVACY
-I dati vengono salvati in localStorage nel browser del dispositivo. Non sono sincronizzati né cifrati end-to-end. Evita di inserire password, dati bancari completi o informazioni altamente sensibili. Cancellare i dati del sito/browser può eliminarli. Chatty è una funzione locale a risposte guidate, non un modello AI generativo.
+## Limiti importanti
+- Chatty NON è un modello generativo incluso. Per AI generativa serve un backend HTTPS protetto, da implementare e distribuire separatamente.
+- Il client non invia al backend dati di salute o diario; il contesto trasmesso è un riepilogo limitato.
+- I dati IndexedDB sono locali ma NON cifrati e NON sincronizzati tra dispositivi.
+- Le ricorrenze generano la prossima occorrenza quando viene salvata l'attività; non esiste ancora un motore di scheduler in background.
+- Le notifiche push non sono implementate.
+- Il quiz patente è dimostrativo, non sostituisce il database ufficiale dei quiz ministeriali né il materiale dell'autoscuola.
+- Nessun test E2E su iPhone/iPad è stato eseguito.
+
+## Installazione di prova
+Caricare i file nel ramo di sviluppo, verificare la configurazione GitHub Pages su ambiente di test o usare un hosting di staging. Non sostituire `main` prima dei controlli e di un backup dei dati.
+
+Aprire da Safari via HTTPS e usare Condividi → Aggiungi alla schermata Home.
